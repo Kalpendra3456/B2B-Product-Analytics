@@ -1,0 +1,7 @@
+.pbi/
+__pycache__/
+*.pyc
+*.tmp
+*.log
+BloomLab/
+BloomStudio/
